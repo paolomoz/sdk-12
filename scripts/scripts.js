@@ -41,6 +41,29 @@ async function loadFonts() {
 }
 
 /**
+ * Moves instrumentation attributes from a source element to a target element.
+ * Used to preserve analytics/tracking data when restructuring DOM.
+ * @param {Element} source The source element
+ * @param {Element} target The target element
+ */
+export function moveInstrumentation(source, target) {
+  if (!source || !target) return;
+
+  // Move all data attributes that start with 'data-' (analytics markers)
+  [...source.attributes].forEach((attr) => {
+    if (attr.name.startsWith('data-')) {
+      target.setAttribute(attr.name, attr.value);
+      source.removeAttribute(attr.name);
+    }
+  });
+
+  // Move any <sup> elements (often used for instrumentation)
+  source.querySelectorAll(':scope > sup').forEach((sup) => {
+    target.append(sup);
+  });
+}
+
+/**
  * Builds all synthetic blocks in a container element.
  * @param {Element} main The container element
  */

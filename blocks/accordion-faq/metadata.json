@@ -1,0 +1,42 @@
+{
+  "variantName": "accordion-faq",
+  "baseBlock": "accordion",
+  "version": "1.0.0",
+  "created": "2025-10-30T03:55:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.wknd-trendsetters.site/",
+    "originPage": "fashion blog homepage - FAQ section",
+    "blockPosition": "bottom"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "grey",
+    "density": "minimal",
+    "purpose": "faq",
+    "imagePattern": "noimg",
+    "textLength": "short"
+  },
+  "contentPattern": {
+    "structure": "question + answer pairs",
+    "itemCount": 4
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "FAQ sections",
+      "Q&A content",
+      "collapsible help content"
+    ],
+    "notSuitableFor": [
+      "always-visible content",
+      "image-heavy sections",
+      "non-interactive content"
+    ],
+    "similarVariants": []
+  },
+  "usage": {
+    "pagesUsing": [
+      "/index"
+    ],
+    "reuseCount": 2,
+    "lastUsed": "2025-10-30T04:14:30.000Z"
+  }
+}

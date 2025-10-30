@@ -1,0 +1,42 @@
+{
+  "variantName": "tabs-trends",
+  "baseBlock": "tabs",
+  "version": "1.0.0",
+  "created": "2025-10-30T03:55:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.wknd-trendsetters.site/",
+    "originPage": "fashion blog homepage - trends tabs",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "dark",
+    "density": "minimal",
+    "purpose": "content-switcher",
+    "imagePattern": "large",
+    "textLength": "short"
+  },
+  "contentPattern": {
+    "structure": "3 tabs with heading + image content",
+    "tabCount": 3
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "content categorization",
+      "trend showcases",
+      "interactive content sections"
+    ],
+    "notSuitableFor": [
+      "single content section",
+      "FAQ content",
+      "text-heavy sections"
+    ],
+    "similarVariants": []
+  },
+  "usage": {
+    "pagesUsing": [
+      "/index"
+    ],
+    "reuseCount": 2,
+    "lastUsed": "2025-10-30T04:14:30.000Z"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "variantName": "hero-fashion",
+  "baseBlock": "hero",
+  "version": "1.0.0",
+  "created": "2025-10-30T03:55:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.wknd-trendsetters.site/",
+    "originPage": "fashion blog homepage",
+    "blockPosition": "top"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "purpose": "fashion-hero",
+    "imagePattern": "noimg",
+    "textLength": "medium"
+  },
+  "contentPattern": {
+    "structure": "heading + description + 2 CTAs",
+    "headingMaxLength": 50,
+    "descriptionMaxLength": 200,
+    "buttonCount": 2,
+    "imageCount": 0
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "fashion blog landing pages",
+      "lifestyle blog homepages",
+      "text-focused hero sections"
+    ],
+    "notSuitableFor": [
+      "product pages with background images",
+      "video-centric pages",
+      "image-heavy hero sections"
+    ],
+    "similarVariants": []
+  },
+  "designTokens": {
+    "primaryColor": "#000000",
+    "backgroundColor": "#ffffff",
+    "fontFamily": "system-ui",
+    "padding": "40px 24px"
+  },
+  "usage": {
+    "pagesUsing": [
+      "/index"
+    ],
+    "reuseCount": 2,
+    "lastUsed": "2025-10-30T04:14:30.000Z"
+  }
+}

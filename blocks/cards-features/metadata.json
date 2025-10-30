@@ -1,0 +1,44 @@
+{
+  "variantName": "cards-features",
+  "baseBlock": "cards",
+  "version": "1.0.0",
+  "created": "2025-10-30T03:55:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.wknd-trendsetters.site/",
+    "originPage": "fashion blog homepage - features section",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "compact",
+    "purpose": "feature-list",
+    "imagePattern": "icon",
+    "textLength": "short"
+  },
+  "contentPattern": {
+    "structure": "icon + short description",
+    "descriptionMaxLength": 100,
+    "cardCount": 8,
+    "imageCount": 0
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "feature lists",
+      "benefit highlights",
+      "icon-based content grids"
+    ],
+    "notSuitableFor": [
+      "photo-heavy layouts",
+      "article cards with images",
+      "product showcases"
+    ],
+    "similarVariants": []
+  },
+  "usage": {
+    "pagesUsing": [
+      "/index"
+    ],
+    "reuseCount": 2,
+    "lastUsed": "2025-10-30T04:14:30.000Z"
+  }
+}

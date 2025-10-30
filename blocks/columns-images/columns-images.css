@@ -1,0 +1,37 @@
+/* Full-width block - break out of section container */
+.columns-images {
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+}
+
+/* Mobile-first: single column layout */
+.columns-images > div {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  margin-top: 48px;
+  padding: 0;
+  max-width: 100%;
+}
+
+.columns-images img {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  object-fit: cover;
+  aspect-ratio: 1 / 1;
+  display: block;
+}
+
+/* Desktop: two-column grid layout */
+@media (width >= 900px) {
+  .columns-images > div {
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    margin-top: 128px;
+  }
+}

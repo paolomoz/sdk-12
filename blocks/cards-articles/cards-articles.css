@@ -1,0 +1,112 @@
+/* Cards container - 2 column grid layout */
+.cards-articles > ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 48px;
+}
+
+/* Individual card - horizontal grid layout (image left, content right) */
+.cards-articles > ul > li {
+  border: none;
+  background-color: transparent;
+  display: grid;
+  grid-template-columns: 264px 264px;
+  gap: 32px;
+  align-items: center;
+}
+
+/* Card link wrapper */
+.cards-articles > ul > li a {
+  display: block;
+  text-decoration: none;
+  color: var(--text-color);
+  transition: opacity 0.3s, color 0.3s ease-in-out;
+}
+
+.cards-articles > ul > li a:hover {
+  opacity: 0.6;
+}
+
+/* Image styling - square with rounded corners */
+.cards-articles .cards-card-image {
+  line-height: 0;
+}
+
+.cards-articles > ul > li img {
+  width: 264px;
+  height: 264px;
+  max-width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+/* Card body/content */
+.cards-articles .cards-card-body {
+  margin: 0;
+}
+
+/* Category tag - first paragraph with rounded pill background */
+.cards-articles .cards-card-body > p:first-child {
+  background-color: rgba(0, 0, 0, 0.1);
+  padding: 2px 9px;
+  border-radius: 1600px;
+  font-size: 12px;
+  font-weight: 400;
+  display: inline-block;
+  width: fit-content;
+  margin: 0 0 4px 0;
+}
+
+/* Read time - second paragraph */
+.cards-articles .cards-card-body > p:nth-child(2) {
+  font-size: 14.08px;
+  font-weight: 400;
+  margin: 0 0 16px 0;
+}
+
+/* Heading styling - third element (h3) */
+.cards-articles h3 {
+  font-size: var(--heading-font-size-l);
+  font-weight: 400;
+  font-family: var(--heading-font-family);
+  line-height: 1.3;
+  color: var(--text-color);
+  margin: 0 0 11.28px 0;
+}
+
+/* Description paragraph - fourth paragraph */
+.cards-articles .cards-card-body > p:nth-child(4) {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text-color);
+  margin: 0 0 10px 0;
+}
+
+/* "Read" link at bottom - last paragraph */
+.cards-articles .cards-card-body > p:last-child {
+  font-size: 16px;
+  margin: 0;
+}
+
+/* Responsive - single column on mobile */
+@media (max-width: 768px) {
+  .cards-articles > ul {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  /* Stack image and content vertically on mobile */
+  .cards-articles > ul > li {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .cards-articles > ul > li img {
+    width: 100%;
+    height: auto;
+  }
+}

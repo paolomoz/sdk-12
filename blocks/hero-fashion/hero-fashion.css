@@ -1,0 +1,129 @@
+/* Hero Fashion Block - Extracted from original design */
+.hero-fashion-container .hero-fashion-wrapper {
+  max-width: unset;
+  padding: 0;
+}
+
+.hero-fashion {
+  padding: var(--spacing-section-vertical) 0;
+  background-color: var(--light-color);
+}
+
+/* Content wrapper - centered text layout (second div > inner div contains content) */
+.hero-fashion > div:nth-child(2) > div {
+  max-width: 1000px;
+  margin: 0 auto 128px;
+  padding: 0 16px;
+  text-align: center;
+}
+
+/* Heading styles */
+.hero-fashion h1 {
+  font-size: var(--heading-font-size-xxl);
+  font-weight: 400;
+  line-height: 1.04;
+  letter-spacing: -0.01em;
+  color: var(--text-color);
+  margin-bottom: 27.12px;
+  text-align: center;
+}
+
+/* Paragraph styles */
+.hero-fashion p {
+  font-size: 18.08px;
+  line-height: 1.6;
+  color: rgba(0, 0, 0, 0.7);
+  margin-top: 0;
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+/* Button container */
+.hero-fashion .button-container {
+  display: flex;
+  gap: 8px;
+  margin-top: 32px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Buttons - flex display for proper centering */
+.hero-fashion a:any-link {
+  display: flex;
+  align-items: center;
+  padding: var(--button-padding);
+  border-radius: var(--button-border-radius);
+  font-size: var(--body-font-size-m);
+  font-weight: 400;
+  background-color: transparent;
+  color: var(--text-color);
+  text-decoration: none;
+  margin: 0;
+  transition: var(--button-transition);
+}
+
+/* Primary button (first link with accent shadow) */
+.hero-fashion .button-container p:first-child a {
+  box-shadow: 0 0 0 2px var(--text-color) inset, 4px 4px 0 0 var(--accent-shadow);
+}
+
+.hero-fashion .button-container p:first-child a:hover {
+  box-shadow: 0 0 0 2px var(--text-color) inset, 7px 7px 0 0 var(--accent-shadow);
+  background-color: rgba(244, 254, 139, 0.1);
+  text-decoration: none;
+}
+
+/* Secondary button (no accent shadow) */
+.hero-fashion .button-container p:last-child a {
+  box-shadow: 0 0 0 2px var(--text-color) inset;
+}
+
+.hero-fashion .button-container p:last-child a:hover {
+  box-shadow: 0 0 0 2px var(--text-color) inset;
+  background-color: rgba(244, 254, 139, 0.05);
+  text-decoration: none;
+}
+
+/* Image section - flex layout for two images side by side */
+.hero-fashion > .image-wrapper {
+  display: flex;
+  gap: 8px;
+  margin: 32px auto 0;
+  max-width: 1200px;
+  padding: 0 var(--spacing-section-horizontal);
+}
+
+.hero-fashion img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+/* Responsive adjustments */
+@media (width < 900px) {
+  .hero-fashion > div:nth-child(2) > div {
+    margin: 0 var(--spacing-section-horizontal) 64px;
+    padding: 0;
+  }
+
+  .hero-fashion > .image-wrapper {
+    flex-direction: column;
+    gap: 16px;
+  }
+}
+
+@media (width < 768px) {
+  .hero-fashion h1 {
+    font-size: var(--heading-font-size-xl);
+  }
+
+  .hero-fashion p {
+    font-size: var(--body-font-size-m);
+  }
+
+  .hero-fashion .button-container {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
